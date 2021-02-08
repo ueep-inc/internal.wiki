@@ -21,4 +21,4 @@ The core auth service will be a dedicated service/package/module for authenticat
 * Maintaining the naming conventions properly (will be defined later by all founders)
 
 ### Architectural design
-![](https://drive.google.com/file/d/1mFnh_svNYGvoIwQJ8MFzRtZe3V7TUlXC/view?usp=sharing)
+![draft](https://user-images.githubusercontent.com/78703600/107284940-acac4680-6a88-11eb-8491-c463583f6fa8.png)
